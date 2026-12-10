@@ -1,0 +1,12 @@
+# Factor-Prune, LLaMA-2-7B, 2:4 semi-structured sparsity.
+# The paper's Table 1 setting for this cell (selected on C4 validation): FAST, k=768.
+# Expected (seed 0): WikiText-2 PPL ~9.02 (3-seed mean in the paper 9.05 +- 0.03).
+model: NousResearch/Llama-2-7b-hf
+prune_method: factorprune
+sparsity_type: "2:4"
+rank: 768
+fp_mode: fast
+fp_cg_steps: 0
+fp_lambda: 0.01
+nsamples: 128
+seed: 0

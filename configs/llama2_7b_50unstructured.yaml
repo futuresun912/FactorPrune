@@ -1,0 +1,15 @@
+# Factor-Prune, LLaMA-2-7B, 50% unstructured sparsity.
+# The paper's Table 1 setting for this cell (selected on C4 validation):
+# FAST k=768 + 10 CG steps with the low-rank preconditioner.
+# Expected (seed 0): WikiText-2 PPL ~6.95, C4-val ~9.15 (3-seed mean in the paper 6.97 +- 0.02).
+model: NousResearch/Llama-2-7b-hf
+prune_method: factorprune
+sparsity_type: unstructured
+sparsity_ratio: 0.5
+rank: 768
+fp_mode: fast
+fp_cg_steps: 10
+fp_cg_precond: lowrank
+fp_lambda: 0.01
+nsamples: 128
+seed: 0

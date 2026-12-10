@@ -1,0 +1,15 @@
+# Factor-Prune dependencies. Tested with: Python 3.12, torch 2.11, transformers 5.5,
+# datasets 4.8, accelerate 1.13, lm-eval 0.4.11. Install the torch build that matches
+# your CUDA toolkit first (https://pytorch.org). Older versions may work but are untested.
+torch>=2.4
+transformers>=4.44
+datasets>=2.20
+accelerate>=0.30
+numpy>=1.24
+pyyaml>=6.0
+sentencepiece        # LLaMA-2 slow tokenizer
+protobuf
+# Optional: only needed for --eval_zero_shot (7-task accuracy)
+lm-eval>=0.4.4
+# Optional: unit tests
+pytest
