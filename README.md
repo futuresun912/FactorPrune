@@ -6,6 +6,9 @@ and Optimal One-Shot LLM Pruning** (AAAI 2027).
 Lu Sun and Motoki Shiga (Tohoku University; RIKEN AIP)
 <!-- Paper link and citation: added after the camera-ready version is published. -->
 
+Technical appendix (derivations, proofs, implementation details, additional
+results): [`paper/FactorPrune_technical_appendix.pdf`](paper/FactorPrune_technical_appendix.pdf)
+
 This repository contains the Factor-Prune solver, the Wanda / SparseGPT /
 Magnitude baselines in the same calibration harness, and a few **demo
 experiments** on LLaMA-2-7B that use the paper's settings. It is a compact
@@ -66,6 +69,7 @@ factor-prune/
 │   ├── demo_rank_selection.sh    # demo 3: the rank-selection rule (C4 validation)
 │   ├── summarize.py              # table / selection from result records
 │   └── download_model.sh
+├── paper/FactorPrune_technical_appendix.pdf
 ├── examples/run_factor_prune.py  # the whole workflow in one short script
 └── tests/test_factor_prune.py    # CPU unit tests for the solver
 ```
