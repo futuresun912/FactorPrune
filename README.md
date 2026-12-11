@@ -8,7 +8,7 @@ Lu Sun<sup>1,2</sup> and Motoki Shiga<sup>1,2,3</sup>
 <sup>1</sup> Unprecedented-scale Data Analytics Center, Tohoku University, Sendai, Japan  
 <sup>2</sup> RIKEN Center for Advanced Intelligence Project (AIP), Tokyo, Japan  
 <sup>3</sup> National Institute for Materials Science (NIMS), Tsukuba, Japan
-<!-- Paper link and citation: added after the camera-ready version is published. -->
+<!-- Paper link: added after the camera-ready version is published. -->
 
 Technical appendix (derivations, proofs, implementation details, additional
 results): [`paper/FactorPrune_technical_appendix.pdf`](paper/FactorPrune_technical_appendix.pdf)
@@ -218,4 +218,13 @@ from [SparseGPT](https://github.com/IST-DASLab/sparsegpt) (Apache-2.0), and
 
 ## Citation
 
-A citation entry will be added when the camera-ready paper is published.
+If you use this code, please cite:
+
+```bibtex
+@inproceedings{sun2027factorprune,
+  title     = {Factor-Prune: Structured Hessians Bridge Metric-Based and Reconstruction-Based One-Shot {LLM} Pruning},
+  author    = {Sun, Lu and Shiga, Motoki},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2027}
+}
+```
