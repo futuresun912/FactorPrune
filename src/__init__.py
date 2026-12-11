@@ -1,4 +1,4 @@
-"""Factor-Prune: structured Hessians for efficient and optimal one-shot LLM pruning."""
+"""Factor-Prune: structured Hessians bridge metric-based and reconstruction-based one-shot LLM pruning."""
 
 from .factor_prune import FactorPrune, randomized_eigsh_psd
 

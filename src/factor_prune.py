@@ -1,7 +1,7 @@
 """
 Factor-Prune: the per-layer solver.
 
-Structured Hessians bridge efficient and optimal one-shot LLM pruning.
+Structured Hessians bridge metric-based and reconstruction-based one-shot LLM pruning.
 
 We approximate the (damped) layer Hessian
         H = X X^T + lambda I            (X in R^{d_in x n}, n calibration tokens)

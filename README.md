@@ -1,9 +1,13 @@
 # Factor-Prune
 
-Reference implementation of **Factor-Prune: Structured Hessians Bridge Efficient
-and Optimal One-Shot LLM Pruning** (AAAI 2027).
+Reference implementation of **Factor-Prune: Structured Hessians Bridge
+Metric-Based and Reconstruction-Based One-Shot LLM Pruning** (AAAI 2027).
 
-Lu Sun and Motoki Shiga (Tohoku University; RIKEN AIP)
+Lu Sun<sup>1,2</sup> and Motoki Shiga<sup>1,2,3</sup>
+
+<sup>1</sup> Unprecedented-scale Data Analytics Center, Tohoku University, Sendai, Japan  
+<sup>2</sup> RIKEN Center for Advanced Intelligence Project (AIP), Tokyo, Japan  
+<sup>3</sup> National Institute for Materials Science (NIMS), Tsukuba, Japan
 <!-- Paper link and citation: added after the camera-ready version is published. -->
 
 Technical appendix (derivations, proofs, implementation details, additional
